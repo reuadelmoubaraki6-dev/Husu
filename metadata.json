@@ -1,0 +1,6 @@
+{
+  "name": "Red Eye House",
+  "description": "A first-person pixelated survival horror shooter set inside a pitch-black weird house filled with red-eyed zombies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
